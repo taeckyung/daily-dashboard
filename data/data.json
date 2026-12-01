@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-11-30T23:44:55+00:00",
+  "updated_at": "2026-12-01T23:42:51+00:00",
   "runs": [
+    {
+      "date": "2026-12-02",
+      "summary": "채용 신규 11건(병역일터 12/1 등록 3건: 스마트링크 재공고, 이지솔루션즈, AIRI 재공고; RNDJOB 이지케어텍 AI Engineer; 사람인 검색으로 아론티어 2건, KYCG, 에너자이, 아이벡스, 이지케어텍 의료 AI R&D 전문연; LG유플러스 Speech AI; LG AI연구원 Residency/Postdoc seq 306 공고는 404로 내려가 종료 처리). GPU 신규와 변경 없음(AICA 1트랙 12/4 마감 임박). 펀딩 신규 2건(Simons Institute Resolution 포닥 펠로십, AI and TCS pod 포닥 펠로십, 12/15 마감), 12/1 마감 4건(Simons 프로그램 펠로십, BIDMaP, Neukom, Caltech CMS) 연장 없이 자동 종료. 병역일터 427건·RNDJOB 52건 전수 확인. 국가 AI컴퓨팅자원 지원포털(aiinfrahub.kr) 접속 실패(HTTP 400 Request Blocked), 당일 확인 불가",
+      "new": {
+        "jobs": [
+          "lguplus-cto-speech-ai-1002062",
+          "ezcaretech-jeonmun-medical-ai-rnd-247049",
+          "aronteer-ai-researcher-scientist-jeonmun-55693205",
+          "aronteer-ai-protein-design-jeonmun-55693227",
+          "kycg-ml-dl-researcher-jeonmun-55678447",
+          "enerzai-ml-engineer-researcher-jeonmun-55555657",
+          "aivex-deep-learning-research-engineer-jeonmun-55508151",
+          "smartlink-jeonmun-machine-vision-ai-2000001571100",
+          "egsolutions-jeonmun-2027h1-building-ai-cv-2000001571097",
+          "airi-jeonmun-ai-edu-platform-developer-2000001570905",
+          "ezcaretech-ai-engineer-jeonmun-00172874"
+        ],
+        "gpu": [],
+        "funding": [
+          "simons-institute-resolution-postdoctoral-fellowship-2027",
+          "simons-institute-ai-tcs-postdoctoral-fellowship-2027"
+        ]
+      },
+      "changed": {
+        "jobs": [
+          "lg-ai-research-scientific-foundation-model-residency-postdoc-306"
+        ],
+        "gpu": [],
+        "funding": []
+      }
+    },
     {
       "date": "2026-12-01",
       "summary": "신규 채용 1건(빅밸류 AI 에이전트 연구원, RNDJOB). 그래파이 마감일 미기재로 정정. 11/30 마감 공고 자동 종료. GPU·펀딩 신규 없음, aiinfrahub 전 공고 접수마감",
@@ -411,7 +442,7 @@
       "note": "AI, Data Intelligence, 6G, Robot 등 8개 분야 인재풀. 특정 포지션 공고 아님. 서울 우면",
       "status": "open",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -426,7 +457,7 @@
       "note": "현역 신규편입 대상. '27년 편입은 TO 확보 여부에 따라 결정. 조기 마감 가능. 역삼",
       "status": "open",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -441,7 +472,7 @@
       "note": "계약직 1년(정규전환 가능). 조기 마감 가능. 역삼 또는 성수",
       "status": "open",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -456,7 +487,7 @@
       "note": "계약직 2년(정규전환 가능). 조기 마감 가능. 역삼",
       "status": "open",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -471,7 +502,7 @@
       "note": "LLM/LMM pre-training, post-training. 공고에 전문연구요원 채용 및 전직 불가 명시",
       "status": "open",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -484,10 +515,17 @@
       "deadline_text": "수시",
       "url": "https://www.lgresearch.ai/careers/view?seq=306",
       "note": "Residency 또는 Postdoc 1년 계약. 전문연 불가 명시",
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
-      "changes": []
+      "last_seen": "2026-12-02",
+      "changes": [
+        {
+          "date": "2026-12-02",
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        }
+      ]
     },
     {
       "id": "lg-ai-research-ontology-knowledge-graph-331",
@@ -501,7 +539,7 @@
       "note": "전문연 불가 명시",
       "status": "open",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -516,7 +554,7 @@
       "note": "수리최적화 + ML/RL. 전문연 불가 명시",
       "status": "open",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -531,7 +569,7 @@
       "note": "제조 비전 검사, AI Agent. 전문연 불가 명시",
       "status": "open",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -567,7 +605,7 @@
       "note": "정규직, 신규편입 및 전직 대상. 강남",
       "status": "open",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -582,7 +620,7 @@
       "note": "제목에만 전문연구요원 표기, 본문에 편입/전직 조건 없음. SW(Kernel, Compiler, Runtime, SDK, MLOps) 중심",
       "status": "open",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -617,7 +655,7 @@
       "note": "3DGS/NeRF, SMPL-X. 서울 강남",
       "status": "open",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -652,7 +690,7 @@
       "note": "마감일은 병역일터 공고 기준. 신규편입만. CTR/CVR 예측, RTB. 서울 강남",
       "status": "open",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -687,7 +725,7 @@
       "note": "2026-12-01 기준 회사 채용 페이지에 [병특] AI Engineer (전문연구요원), [병특] DB Engineer (전문연구요원) 공고가 마감일 없이 게시 중. 기존 마감일 2026-11-30은 서울대 기계공학부 게시 공고문 기준. 전문연은 대전 연구소 근무",
       "status": "open",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": [
         {
           "date": "2026-12-01",
@@ -715,7 +753,7 @@
       "note": "rndjob 게시 기준, 신규편입/전직 구분 미확인. 서울 서초/강남",
       "status": "open",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -771,7 +809,7 @@
       "note": "현역 전문연구요원, 전직 불가. 산업용 이상탐지, 공정 예측 딥러닝. 서울 동작",
       "status": "open",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -785,7 +823,7 @@
       "note": "현역 전문연구요원, 전직 불가. 제조 데이터 분석, 시계열 이상탐지. 서울 동작",
       "status": "open",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -799,7 +837,7 @@
       "note": "현역 전문연구요원, 전직 가능. LLM 서빙 플랫폼, MLOps. 서울 강남",
       "status": "open",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -813,7 +851,7 @@
       "note": "현역 전문연구요원, 전직 가능. 멀티모달, LLM 모델 학습과 평가. 서울 강남",
       "status": "open",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -869,7 +907,7 @@
       "note": "현역/보충역, 신규/전직 구분은 공고문에서 미확인. 서울",
       "status": "open",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -883,7 +921,7 @@
       "note": "현역/보충역, 신규/전직 구분은 공고문에서 미확인. 서울 강남/서초. 1명",
       "status": "open",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -897,7 +935,7 @@
       "note": "비고에 '전문연구요원/산업기능요원 대상 채용' 명시(고용형태 칸은 산업기능요원 보충역). 의료영상 딥러닝 모델 개발. 서울 강남. 회사 채용 홈페이지 직접 지원만 가능",
       "status": "open",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -911,7 +949,7 @@
       "note": "현역 전문연구요원, 전직 가능. 생체신호 분석 알고리즘 개발. 경기 성남(판교). 2명",
       "status": "open",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -988,7 +1026,7 @@
       "note": "현역 전문연구요원, 전직 가능. 의료영상, 생체 음향 신호처리 딥러닝, 강화학습 기반 제어. 서울 송파. 2명",
       "status": "open",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1023,7 +1061,7 @@
       "note": "rndjob 게시 기준. R&D 과제 AI 기술 개발, 정부과제 기획. 대전 유성/충남 천안. 1명",
       "status": "open",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1058,7 +1096,7 @@
       "note": "rndjob 게시 기준. 뇌파, 심전도 등 생체신호 AI 알고리즘 설계, 경량화. 경기 성남 분당. 1명",
       "status": "open",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1072,7 +1110,7 @@
       "note": "rndjob 게시 기준, 신규편입/전직 구분 미확인. DBpia 운영사 AI사업부. 회사 홈페이지 지원. 서울 마포",
       "status": "open",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1086,7 +1124,7 @@
       "note": "rndjob 게시 기준, 담당업무 상세 미기재. 제목에 전직 포함 명시. 경기 성남 분당. 2명",
       "status": "open",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1100,7 +1138,7 @@
       "note": "rndjob 게시 기준. 문서 인식 모델, VLM, AI 에이전트 연구개발, 모델 서빙 최적화. 서울 서초",
       "status": "open",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1114,7 +1152,7 @@
       "note": "rndjob 게시 기준, 신규편입/전직 구분 미확인. 이미지 기반 Multi-task foundation model, 이기종 센서 Perception. 서울 강남. 1명",
       "status": "open",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1128,7 +1166,7 @@
       "note": "AI Agent/Agentic AI, Ontology·Knowledge Graph 기반 RAG, 강화학습 기반 생산·재고 최적화(제조·SCM). 접수는 잡코리아/사람인. 서울 강남. 1명",
       "status": "open",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1142,7 +1180,7 @@
       "note": "대기오염 예측 등 환경·보건 분야 머신러닝 및 AI 연구, 국가 R&D 수행. 인천 환경산업연구단지. 1명",
       "status": "open",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1199,7 +1237,7 @@
       "note": "정규직. 전문연구요원 현역 신규편입 및 전직, 보충역 신규편입 및 전직 가능 명시. 추천, MLOps, 검색, LLM/RAG/멀티모달 중 인터뷰 후 배치. 마감일 미기재. 서울",
       "status": "open",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1214,7 +1252,7 @@
       "note": "서울. 2026-11-16 게시",
       "status": "open",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1229,7 +1267,7 @@
       "note": "2026-11-04 등록",
       "status": "open",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1244,7 +1282,7 @@
       "note": "2026-09-30 등록",
       "status": "open",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1259,7 +1297,7 @@
       "note": "2026-09-30 등록",
       "status": "open",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1274,7 +1312,7 @@
       "note": "2026-03-16 등록",
       "status": "open",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1289,7 +1327,7 @@
       "note": "2026-08-05 등록",
       "status": "open",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1304,7 +1342,7 @@
       "note": "2025-02-26 등록",
       "status": "open",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1319,7 +1357,7 @@
       "note": "Language Lab. 석·박사 우대. 전문연구요원 채용 및 전직 불가 명시",
       "status": "open",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1334,7 +1372,7 @@
       "note": "서울",
       "status": "open",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1349,7 +1387,7 @@
       "note": "2026-07-03 게시",
       "status": "open",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1364,7 +1402,7 @@
       "note": "2026-05-18 게시",
       "status": "open",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1379,7 +1417,7 @@
       "note": "전문연구요원 공고(191639)와 별도의 일반 채용 공고",
       "status": "open",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1393,7 +1431,7 @@
       "note": "rndjob 게시 기준, 신규편입/전직 구분 미확인. 영상처리(왜곡 보정, 영상 안정화), 3D Geometry 기반 정합, 객체 추출·추적 알고리즘 개발. 서울 강남. 1명",
       "status": "open",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1407,7 +1445,7 @@
       "note": "RNDJOB 전문연구요원 채용관. 접수 2026-11-23 ~ 2027-01-31. 시계열 예측 Foundation·Multi-modal 모델, LLM 기반 예측 Agent, 강화학습·Causal ML 연구개발. 정규직/병역특례, 연 4,400만~4,600만원, 서울 마포구. 기업부설연구소, 사원 21명",
       "status": "open",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1422,7 +1460,7 @@
       "note": "서울(하이브리드). Research Science 팀. 2026-11-24 게시",
       "status": "open",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1436,7 +1474,7 @@
       "note": "잡코리아 공고. 2026-11-24 게시. 전문연 가능은 제목 표기 기준",
       "status": "open",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1450,7 +1488,7 @@
       "note": "잡코리아 공고. 2026-10-15 게시. 전문연 가능은 제목 표기 기준",
       "status": "open",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1464,7 +1502,7 @@
       "note": "병역일터 공고 기준. 2026-11-26 등록. 모집 1명, 급여 4000~5000만원. 서울 용산. 벤처기업부설연구소. 업무: 스포츠 퍼포먼스 분석 알고리즘 고도화, LLM과 AI Agent 기반 선수 데이터 해석 연구",
       "status": "open",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1478,7 +1516,7 @@
       "note": "병역일터 공고 기준. 2026-11-26 등록. 모집 1명, 급여 4000~5000만원. 서울 용산. 벤처기업부설연구소. 업무: GNSS, IMU, 영상 데이터 융합 선수 움직임 분석, 다중 객체 추적과 이동 경로 복원 연구",
       "status": "open",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1493,7 +1531,7 @@
       "note": "2026-11-26 게시. 전문연구요원 희망자만 지원 가능. 정규직, 신규편입과 전직 대상. 마감일 미기재",
       "status": "open",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1508,7 +1546,7 @@
       "note": "Materials Intelligence Lab. 등록 2025-10-27. 공고에 '병역지정업체가 아니므로 전문연구요원 채용 및 전직 불가' 명시",
       "status": "open",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1523,7 +1561,7 @@
       "note": "Language Lab. 등록 2025-04-18. 공고에 '병역지정업체가 아니므로 전문연구요원 채용 및 전직 불가' 명시",
       "status": "open",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1538,7 +1576,7 @@
       "note": "회사 채용 페이지 기준. 공고에 마감일과 상시 여부 모두 미기재",
       "status": "open",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1552,7 +1590,7 @@
       "note": "접수 2026-11-23 ~ 12-20 23:59, SK텔레콤 채용 홈페이지 지원. 정규직. 차세대 Foundation Model 아키텍처 선행 연구, 데이터 설계·합성, RL 기반 post-training, 자동 평가. 공고에 전문연구요원 언급 없음. 잡코리아 게시 공고 기준(SKT 채용 홈페이지 원문은 미확인)",
       "status": "open",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1566,7 +1604,7 @@
       "note": "공고 제목에 전문연구요원 명시. RAG 파이프라인, 모델 파인튜닝, 문서 파싱 등 LLM 기능 연구개발. 근무지 서울 강남구. 우대: 정부과제 수행, VLM·OCR 멀티모달 경험, 학회 논문 실적",
       "status": "open",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1580,7 +1618,7 @@
       "note": "RNDJOB 전문연구요원 채용관 공고, 고용형태 병역특례. 접수 2026-06-16 ~ 12-31. 2명. 머신비전 검사·측정장비 응용프로그램 개발, 영상처리·패턴인식·컴퓨터 비전 알고리즘 개발. 근무지 경기 수원시 권선구. 급여 4,200만원 ~ 4,400만원",
       "status": "open",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1594,7 +1632,161 @@
       "note": "rndjob 게시(2026-09-11~12-31), 고용형태 병역특례. 병역일터 공고(11/27 마감)와 동일 직무. Agent 구조 설계, 지식 베이스 구축, 검색·응답 품질 고도화. 서울 성동. 1명. 홈페이지 지원",
       "status": "open",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
+      "changes": []
+    },
+    {
+      "id": "lguplus-cto-speech-ai-1002062",
+      "company": "LG유플러스",
+      "title": "[CTO] Speech AI 경력 채용",
+      "qualification": "인공지능 관련 전공 석사 이상, 관련 직무 경력 2년 이상. 박사 및 경력 5년 이상 우대. 남성의 경우 병역필 또는 면제자",
+      "jeonmun": "불가",
+      "deadline": "2026-12-06",
+      "url": "https://careers.lg.com/apply/detail?id=1002062",
+      "note": "Speech기술팀. Full-duplex 음성 대화, End-to-end Speech LLM 연구, ASR/TTS 고도화. 서울 강서구. 접수 2026-11-23 ~ 2026-12-06 23:00. 공고에 병역필 또는 면제자 요건 명시",
+      "status": "open",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "changes": []
+    },
+    {
+      "id": "ezcaretech-jeonmun-medical-ai-rnd-247049",
+      "company": "이지케어텍",
+      "title": "[전문연구요원] 의료 AI 연구개발(R&D) 인재 채용",
+      "qualification": "컴퓨터공학, 인공지능, 소프트웨어, 데이터사이언스 등 관련 분야 석사학위 이상 취득자 또는 취득 예정자. 전문연구요원 편입 또는 전직 요건 충족자",
+      "jeonmun": "가능",
+      "deadline": "2026-12-20",
+      "url": "https://ezcaretech.career.greetinghr.com/o/247049",
+      "note": "연구소 AI팀 AI Research Engineer. 의료 AI/머신러닝 모델 연구개발, 의료데이터 분석. 접수 2026-12-01 ~ 2026-12-20. 전형에 코딩테스트 포함",
+      "status": "open",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "changes": []
+    },
+    {
+      "id": "aronteer-ai-researcher-scientist-jeonmun-55693205",
+      "company": "아론티어",
+      "title": "AI Researcher Scientist (병역특례)",
+      "qualification": "관련 분야 석사 이상 또는 유관 업무 경력 2년 이상. 전문연구요원(병역특례) 편입 대상자. 인공지능 관련 분야 박사 우대",
+      "jeonmun": "가능",
+      "deadline": "2026-12-27",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55693205",
+      "note": "AI 신약개발. 분자 생성 모델(VAE, diffusion, RL, GFlowNet), ADMET 예측 모델 개발. 서울 서초구. 접수 2026-11-28 ~ 2026-12-27",
+      "status": "open",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "changes": []
+    },
+    {
+      "id": "aronteer-ai-protein-design-jeonmun-55693227",
+      "company": "아론티어",
+      "title": "AI기반 단백질 디자인 (병역특례)",
+      "qualification": "관련 분야 석사 이상 또는 유관 업무 경력 2년 이상. 병특 지원 가능, 전문연구요원(병역특례) 편입 대상자. 인공지능 관련 분야 박사 우대",
+      "jeonmun": "가능",
+      "deadline": "2026-12-27",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55693227",
+      "note": "단백질/항체 디자인용 생성 모델(diffusion), 단백질 언어 모델 학습 및 파인튜닝, 결합체 구조 예측 모델 개발. 서울 서초구. 접수 2026-11-28 ~ 2026-12-27",
+      "status": "open",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "changes": []
+    },
+    {
+      "id": "kycg-ml-dl-researcher-jeonmun-55678447",
+      "company": "케이와이씨지(KYCG)",
+      "title": "머신러닝/딥러닝 Researcher / 신입, 전문연구요원",
+      "qualification": "딥러닝 프레임워크 개발 경험, 통계 분석 경험, 포트폴리오(논문/연구자료/프로젝트) 제출 필수. 학위 요건 미기재. 전문연구요원 신규편입/전직 가능",
+      "jeonmun": "가능",
+      "deadline": "2026-12-11",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55678447",
+      "note": "웨어러블 의료기기 헬스케어 기업. 생체 신호 기반 딥러닝/머신러닝 모델 개발. 성남 판교. 접수 2026-11-26 ~ 2026-12-11",
+      "status": "open",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "changes": []
+    },
+    {
+      "id": "enerzai-ml-engineer-researcher-jeonmun-55555657",
+      "company": "에너자이",
+      "title": "ML Engineer/Researcher",
+      "qualification": "Transformer 기반 언어 모델(LLM/SLM) 또는 음성 모델 설계 및 학습 경험. 병역특례(전문연구요원) 지원 가능. 관련 전공 석사/박사 우대",
+      "jeonmun": "가능",
+      "deadline": "2026-12-11",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55555657",
+      "note": "온디바이스 AI, 1.58bit 초저비트 양자화, SLM 사전학습 및 경량화. 서울",
+      "status": "open",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "changes": []
+    },
+    {
+      "id": "aivex-deep-learning-research-engineer-jeonmun-55508151",
+      "company": "아이벡스(AIVEX)",
+      "title": "[전문연구요원 가능] 딥러닝 리서치 엔지니어",
+      "qualification": "머신러닝 기초 원리 이해, 최신 AI 논문 분석 및 구현 역량, 머신비전 등 산업용 이미지 처리 프로젝트 경험. 학위 요건 미기재. 탑티어 AI 학회 논문 우대",
+      "jeonmun": "가능",
+      "deadline": "2026-12-06",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55508151",
+      "note": "산업용 AI 비전 검사. 컴퓨터 비전 최신 논문 구현, MLOps 서비스 통합. 서울 서초구. 공고에 전문연구요원 신규 편입 및 전직 지원 가능 명시. 접수 2026-11-07 ~ 2026-12-06",
+      "status": "open",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "changes": []
+    },
+    {
+      "id": "smartlink-jeonmun-machine-vision-ai-2000001571100",
+      "company": "스마트링크",
+      "title": "머신비전 AI 전문연구요원 채용 (석사 이상)",
+      "qualification": "석사 이상(졸업예정 포함), 경력 무관(신입 가능). C++ 숙련, OpenCV 등 머신비전 프로젝트 유경험자",
+      "jeonmun": "가능",
+      "deadline": "2026-12-07",
+      "url": "https://work.mma.go.kr/caisBYIS/search/cygonggogeomsaekView.do?cygonggo_no=2000001571100",
+      "note": "병역일터 2026-12-01 재등록 공고(이전 공고 2000001552089는 11/30 마감). 현역 전문연구요원, 전직 불가. 영상처리기술 연구, 머신비전 시스템 구축, OpenCV 기반 SW 개발. 인천 송도. 1명. 급여 4,000만원 ~ 5,000만원",
+      "status": "open",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "changes": []
+    },
+    {
+      "id": "egsolutions-jeonmun-2027h1-building-ai-cv-2000001571097",
+      "company": "이지솔루션즈",
+      "title": "2027년 상반기 전문연구요원 모집",
+      "qualification": "석사 이상, 신입/경력",
+      "jeonmun": "가능",
+      "deadline": "2026-12-18",
+      "url": "https://work.mma.go.kr/caisBYIS/search/cygonggogeomsaekView.do?cygonggo_no=2000001571097",
+      "note": "병역일터 2026-12-01 등록. 요원형태 보충역 전문연구요원, 전직 불가. 건물 데이터 분석 기술 개발, 인공지능 및 컴퓨터비전 관련 국책연구와 민간용역 수행(건축지능화기술연구소). 서울 마곡. 1명. 급여 3,000만원 ~ 3,200만원",
+      "status": "open",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "changes": []
+    },
+    {
+      "id": "airi-jeonmun-ai-edu-platform-developer-2000001570905",
+      "company": "인공지능연구원(AIRI)",
+      "title": "AI 교육플랫폼 개발자",
+      "qualification": "석사 이상, 신입/경력. 현역 전문연구요원, 전직자 채용 가능",
+      "jeonmun": "가능",
+      "deadline": "2026-12-17",
+      "url": "https://work.mma.go.kr/caisBYIS/search/cygonggogeomsaekView.do?cygonggo_no=2000001570905",
+      "note": "병역일터 2026-12-01 재등록 공고(이전 공고 2000001563289는 11/30 마감). AI 응용 개발, 온라인 교육 플랫폼 LMS 개선, 업무 자동화, AI 교육 커리큘럼 기획. 연구직보다 응용 개발 성격. 성남 판교. 3명 이상. 급여 3,400만원 ~ 3,600만원. 잡코리아 동일 공고(GI_Read/50462847)",
+      "status": "open",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "changes": []
+    },
+    {
+      "id": "ezcaretech-ai-engineer-jeonmun-00172874",
+      "company": "이지케어텍",
+      "title": "연구소 AI Engineer 채용",
+      "qualification": "석사 이상, 신입/경력. 통계/머신러닝/딥러닝 전문지식과 관련 학과 졸업, 연구과제 제안 및 관리 경험, PyTorch/TensorFlow/HuggingFace 사용 경험, LLM 프로젝트 또는 서비스 개발 경험",
+      "jeonmun": "가능",
+      "deadline": "2026-12-31",
+      "url": "https://www.rndjob.or.kr/info/sp_eview01.asp?gno=00172874",
+      "note": "RNDJOB 전문연구요원 채용관 공고, 고용형태 병역특례, 본문에 '전문연구요원 지원 가능(병역특례)' 명기. 접수 2026-12-01 ~ 12-31. 2명. LLM 활용 연구 개발, 예측 모델 및 AI 서비스 개발, 연구 과제 관리(의료 데이터). 근무지 서울 중구. 급여 회사 내규. 회사 채용 페이지 링크는 greetinghr o/147583, 별도 공고인 [전문연구요원] 의료 AI 연구개발(o/247049)과 다른 공고",
+      "status": "open",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
       "changes": []
     }
   ],
@@ -1611,7 +1803,7 @@
       "note": "12/4 14:00 마감. 무상 아님: H100 1장당 월 30만원 부담금(청년·지역기업 50% 할인). 온라인 설명회 11/19 14:00",
       "status": "open",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": [],
       "univ": "가능"
     },
@@ -1651,7 +1843,7 @@
       "note": "GPU 전용 아님, 범용 클라우드 크레딧",
       "status": "open",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": [
         {
           "date": "2026-11-27",
@@ -1699,7 +1891,7 @@
       "note": "글로벌 프로그램, 한국 전용 공모 아님",
       "status": "open",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": [],
       "univ": "불가"
     },
@@ -1716,7 +1908,7 @@
       "note": "글로벌 프로그램, 범용 AWS 크레딧",
       "status": "open",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": [],
       "univ": "불가"
     },
@@ -1733,7 +1925,7 @@
       "note": "글로벌 프로그램. 단계별 금액과 세부 자격은 페이지에 미기재",
       "status": "open",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": [],
       "univ": "불가"
     },
@@ -1750,7 +1942,7 @@
       "note": "글로벌 프로그램. 크레딧 금액은 페이지에 미기재",
       "status": "open",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": [],
       "univ": "불가"
     },
@@ -1806,7 +1998,7 @@
       "note": "접수 2026-03-06 ~ 2026-12-31. 대학원생은 대상에 명시, 대학 연구실 단위 신청 가능 여부 미확인",
       "status": "open",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     }
   ],
@@ -1823,7 +2015,7 @@
       "note": "기초연구사업(개인연구) 1차 신규과제 공모(공고 제2026-1069호). 연구자 신청 11/25 14:00 ~ 12/8 18:00, 기관 승인 12/10 18:00. 전문연구요원 신분 신청자는 12/4까지 공문으로 사전 정보 제출 필수(11/16 재단 공지 postNo=286020). 자격과 규모는 대학 산학협력단 공지 기준이며 재단 신청요강 첨부파일에서 재확인 필요. 국외연수 트랙은 이번 공모에 없음",
       "status": "open",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1860,7 +2052,7 @@
       "note": "2027년 가을 시작. 외국인 지원 가능 여부 미확인",
       "status": "open",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1875,7 +2067,7 @@
       "note": "마감 2026-12-31 23:59 SGT, 추천서 2027-01-07. 2027년 모집 분야(AI, ML 등)는 미확인",
       "status": "open",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -1888,10 +2080,17 @@
       "deadline": "2026-12-01",
       "url": "https://simons.berkeley.edu/research-fellowship-call-applications",
       "note": "접수 2026-10-01 ~ 12-01",
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-01",
-      "changes": []
+      "changes": [
+        {
+          "date": "2026-12-02",
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        }
+      ]
     },
     {
       "id": "berkeley-bidmap-postdoctoral-fellowship-2027",
@@ -1903,10 +2102,17 @@
       "deadline": "2026-12-01",
       "url": "https://bidmap.berkeley.edu/fellowship-opportunities/postdoctoral-fellowships",
       "note": "12-01은 우선 심사 기한, 충원 시까지 심사 지속. AI for science 중심",
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-01",
-      "changes": []
+      "changes": [
+        {
+          "date": "2026-12-02",
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        }
+      ]
     },
     {
       "id": "princeton-citp-fellows-2027-28",
@@ -1920,7 +2126,7 @@
       "note": "12-07 23:59 EST 우선 심사 기한. 포털은 2027-04-30까지 열려 있으나 이후 지원은 잔여 자리가 있을 때만 심사. 기술 정책·사회적 AI 중심으로 코어 ML 연구와는 거리 있음. 포닥 트랙 상세: https://apply.interfolio.com/194712",
       "status": "open",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": [
         {
           "date": "2026-11-22",
@@ -1992,7 +2198,7 @@
       "note": "심사 시작일 2026-12-31까지 지원 시 심사 보장. 공고 종료 2027-02-28",
       "status": "open",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -2007,7 +2213,7 @@
       "note": "마감 2027-01-15 17:00 CET",
       "status": "open",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -2045,7 +2251,7 @@
       "note": "2026-09-23 접수 시작, 2026-11-16 심사 시작 후 충원 시까지 진행",
       "status": "open",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -2060,7 +2266,7 @@
       "note": "2027-01-04는 심사 시작일(full consideration 기한)이며 이후에도 접수 지속. 추천서 2027-01-10까지. 지원 양식: https://forms.gle/xwfDHxvZZbxegpMw9",
       "status": "open",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -2073,10 +2279,17 @@
       "deadline": "2026-12-01",
       "url": "https://neukom.dartmouth.edu/funding/faculty/postdoctoral-fellows",
       "note": "계산과학 융합 펠로십 (AI 전용 아님). 추천서 마감 2026-12-08. 지원: apply.interfolio.com/189760",
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-11-25",
       "last_seen": "2026-12-01",
-      "changes": []
+      "changes": [
+        {
+          "date": "2026-12-02",
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        }
+      ]
     },
     {
       "id": "caltech-cms-postdoctoral-fellowships-2027",
@@ -2088,10 +2301,17 @@
       "deadline": "2026-12-01",
       "url": "https://www.cms.caltech.edu/about/positions",
       "note": "트랙별 일정: CMX 2026-11-30, CMI·CDSF 2026-12-01 (추천서 12-15), DOLCIT(ML) 2027-01-01 심사 시작·마감일 없음. 공통 지원 포털 사용",
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-11-25",
       "last_seen": "2026-12-01",
-      "changes": []
+      "changes": [
+        {
+          "date": "2026-12-02",
+          "field": "status",
+          "from": "open",
+          "to": "closed"
+        }
+      ]
     },
     {
       "id": "utah-one-u-responsible-ai-postdoctoral-fellowship-2027-04",
@@ -2105,7 +2325,7 @@
       "note": "연 2회 접수 (4월 1일, 10월 1일)",
       "status": "open",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -2120,7 +2340,7 @@
       "note": "2027-03-01은 full consideration 기한(추천서 포함), 충원 시까지 접수. 게시 2026-09-24. 참여 대학 중 한 곳 이상에서 근무. 데이터 사이언스 이론 중심",
       "status": "open",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -2136,7 +2356,7 @@
       "note": "2027년 봄 임용 시작. 지원: apply.interfolio.com/115070",
       "status": "open",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "changes": []
     },
     {
@@ -2152,7 +2372,39 @@
       "note": "페이지에 마감 연도 미기재. 지원 링크는 ADP 채용 포털",
       "status": "open",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
+      "changes": []
+    },
+    {
+      "id": "simons-institute-resolution-postdoctoral-fellowship-2027",
+      "name": "Simons Institute - Resolution Postdoctoral Fellowships (AI safety and alignment)",
+      "org": "Simons Institute for the Theory of Computing (UC Berkeley)",
+      "kind": "해외",
+      "target": "임용 시작 시점 기준 박사학위 취득 후 5년 이내. 현직 주니어 교원·포닥도 지원 가능. 국적 요건 미확인",
+      "scale": "2명 선발. 급여·기간 미확인. 2027년 1월 또는 그 이후 가능한 빨리 시작(늦어도 2027년 8월)",
+      "deadline": "2026-12-15",
+      "deadline_text": null,
+      "url": "https://simons.berkeley.edu/simons-institute-call-resolution-postdoctoral-fellowships",
+      "note": "AI safety·alignment 분야(learning theory, TCS, agent foundations, scalable oversight, philosophy). Resolution(버클리 비영리) 기부금으로 일부 지원. 추천서 3부 마감 12월 20일. 공고 본문에는 마감 연도 표기 없음, Simons 포닥 펠로우십 목록 페이지에 'December 15, 2026'로 명시.",
+      "status": "open",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "changes": []
+    },
+    {
+      "id": "simons-institute-ai-tcs-postdoctoral-fellowship-2027",
+      "name": "Simons Institute AI and TCS Research Pod Postdoctoral Fellowships",
+      "org": "Simons Institute for the Theory of Computing (UC Berkeley)",
+      "kind": "해외",
+      "target": "미확인 (공고에 자격 요건 미기재)",
+      "scale": "2년 포닥 펠로우 2명(목록 페이지 기준 'two inaugural two-year postdoctoral fellows'). 급여 미확인. 2027년 1월 또는 그 이후 가능한 빨리 시작(늦어도 2027년 8월)",
+      "deadline": "2026-12-15",
+      "deadline_text": null,
+      "url": "https://simons.berkeley.edu/research-pods/ai-for-tcs-research-pod",
+      "note": "AI for TCS 연구 pod (Director: Venkatesan Guruswami). Renaissance Philanthropy, XTX Markets 지원. 추천서 마감 12월 20일. pod 페이지에는 마감 연도 표기 없음, Simons 포닥 펠로우십 목록 페이지에 'December 15, 2026'로 명시.",
+      "status": "open",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
       "changes": []
     }
   ]
